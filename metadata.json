@@ -1,0 +1,9 @@
+{
+  "name": "Guardia-AI: Smart Campus & City Safety",
+  "description": "An AI-powered safety platform for real-time incident reporting, authority alerts, and surveillance monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
